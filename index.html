@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>교육부 교권보호국</title>
+    <style>
+        /* 기본 스타일 초기화 */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        a { text-decoration: none; color: inherit; }
+
+        /* 1. 최상단 정부 공식 누리집 배너 */
+        .gov-banner {
+            background-color: #f1f1f1;
+            padding: 6px 10%;
+            font-size: 0.75rem;
+            color: #555;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* 2. 헤더 영역 (로고 및 메뉴) */
+        header {
+            background-color: #ffffff;
+            border-bottom: 2px solid #003366; /* 교육부 느낌의 네이비 라인 */
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo-area img {
+            height: 55px; /* 스크린샷의 교육부 로고 크기 맞춤 */
+        }
+        .logo-text {
+            border-left: 1px solid #ccc;
+            padding-left: 15px;
+        }
+        .logo-text h1 {
+            font-size: 1.3rem;
+            color: #222;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+        .logo-text p {
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        /* 주메뉴 (Navigation) */
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            font-size: 1.05rem;
+            font-weight: bold;
+        }
+        .nav-menu li a:hover {
+            color: #003366; /* 마우스 올렸을 때 강조색 */
+        }
+
+        /* 3. 메인 비주얼 및 콘텐츠 영역 */
+        .main-banner {
+            background: linear-gradient(135deg, #003366 0%, #005599 100%);
+            color: white;
+            padding: 60px 10%;
+            text-align: left;
+        }
+        .main-banner h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        .main-banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .content-section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            min-height: 40px; /* 본문 내용 들어갈 자리 */
+        }
+
+        /* 4. 하단 영역 (Footer) */
+        footer {
+            background-color: #2e3238;
+            color: #ccc;
+            padding: 30px 10%;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            margin-top: 100px;
+        }
+        .footer-links {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #444;
+            padding-bottom: 10px;
+        }
+        .footer-links a {
+            margin-right: 20px;
+        }
+        .footer-links a.privacy {
+            color: #ffbc00; /* 개인정보처리방침은 보통 황색 계열로 강조 */
+            font-weight: bold;
+        }
+        .copyright {
+            color: #888;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 최상단 정부 배너 -->
+    <div class="gov-banner">
+        <span>🇰🇷 이 누리집은 대한민국 정부 공식 누리집입니다.</span>
+    </div>
+
+    <!-- 헤더 영역 -->
+    <header>
+        <div class="logo-area">
+            <!-- 이미지 파일명은 가지고 계신 파일명에 맞게 수정하세요 -->
+            <img src="logo.png" alt="교육부 로고">
+            <div class="logo-text">
+                <h1>교육부 교권보호국</h1>
+                <p>Educationl Rights Protection Bureau</p>
+            </div>
+        </div>
+        
+        <!-- 공직 사이트 스타일 메뉴 -->
+        <ul class="nav-menu">
+            <li><a href="#">교권보호국 소개</a></li>
+            <li><a href="#">주요정책</a></li>
+            <li><a href="#">교권침해 신고</a></li>
+            <li><a href="#">정보공개</a></li>
+            <li><a href="#">알림·소식</a></li>
+        </ul>
+    </header>
+
+    <!-- 메인 상단 배너 -->
+    <section class="main-banner">
+        <h2>교권보호국에 오신 것을 환영합니다</h2>
+        <p>안녕하십니까. 대한민국 교육부 교육부장관 직속 교권보호국입니다.</p>
+    </section>
+
+    <!-- 본문 내용이 들어갈 곳 -->
+    <main class="content-section">
+        <!-- 여기에 앞으로 민원신청 버튼이나 공지사항 목록 등을 추가하면 됩니다! -->
+    </main>
+
+    <!-- 푸터 영역 -->
+    <footer>
+        <div class="footer-links">
+            <a href="#" class="privacy">개인정보처리방침</a>
+            <a href="#">이용약관</a>
+            <a href="#">저작권보호정책</a>
+            <a href="#">누리집 안내</a>
+        </div>
+        <p>[우 30119] 세종특별자치시 갈매로 408, 14동 정부세종청사 교육부</p>
+        <p class="copyright">Copyright © Ministry of Education. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
